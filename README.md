@@ -2,7 +2,7 @@
 
 Experiment 1: Data Acquisition, Exploration, and Statistical Analysis
 
-Task 1: Loading of Dataset and NumPy, Pandas Basics for Data Exploration.
+Task 1: Loading of Dataset and NumPy, Pandas Basics for Data Exploration.\n
 Task 2: Perform data acquisition and exploratory analysis using descriptive statistical measures
 to understand dataset characteristics. Suggested Dataset: Pima Indians Diabetes Dataset /
 Iris Dataset.
