@@ -1,6 +1,6 @@
 # <p align="center">24EU04227</p>
 # <p align="center">Machine Learning Lab</p>
-**Experiment 1: Data Acquisition, Exploration, and Statistical Analysis**
+~~**Experiment 1: Data Acquisition, Exploration, and Statistical Analysis**
 
 **Task 1:** Loading of Dataset and NumPy, Pandas Basics for Data Exploration.
 
@@ -9,7 +9,7 @@
 **Task 3:** Analyze data distributions and feature relationships using univariate and multivariate visualization techniques. Suggested Dataset: Iris Dataset.
 
 **Task 4:** Interpret statistical insights and identify significant features influencing predictive analysis. Suggested Dataset: Sonar Dataset.
-
+~~
 **Experiment 2: Data Preprocessing and Feature Engineering for Machine Learning**
 
 **Task 1:** Implement data preprocessing techniques including handling missing values, normalization, standardization, and data transformation. Suggested Dataset: Pima Indians Diabetes Dataset.
