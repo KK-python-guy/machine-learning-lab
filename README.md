@@ -1,4 +1,4 @@
-# 24EU04227
+# <p align="center">24EU04227</p>
 # <p align="center">Machine Learning Lab</p>
 **Experiment 1: Data Acquisition, Exploration, and Statistical Analysis**
 
