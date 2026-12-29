@@ -1,7 +1,5 @@
-markdown
-
 # 24EU04227
-
+##Machine Learning Lab
 **Experiment 1: Data Acquisition, Exploration, and Statistical Analysis**
 
 **Task 1:** Loading of Dataset and NumPy, Pandas Basics for Data Exploration.
